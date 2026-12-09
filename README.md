@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Quang Thành
+- Mã học viên: 2A202604085
+- Lớp: Track 1
+- Nhóm: MeoMeo
+- Thành viên nhóm: Hà Phan Đại Dương; Lê Quân Bảo; Vương Quang Thắng; Lê Quang Linh; Nguyễn Quang Thành
+- Repo làm chung của nhóm: https://github.com/DanielHa01/K5-Track1-Day23-888-AI-Product-Roadmap
+- Sản phẩm AI của nhóm: UniGuide AI, trợ lý AI trả lời câu hỏi học vụ (quy chế, thủ tục, lịch, học phí) cho sinh viên mới, có dẫn nguồn văn bản còn hiệu lực và cán bộ học vụ duyệt trước khi gửi.
 
 | Nhiệm vụ | File |
 |---|---|
